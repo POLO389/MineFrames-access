@@ -1,12 +1,19 @@
 {
-  "about": "MineFrames access list: licensed Minecraft Java accounts allowed to use the mod. Only collaborators of this repository can change it (tools/access.ps1 in MineFrames).",
-  "players": [
-    {
-      "name": "Memepixx_",
-      "uuid": "973bdd4c-b6bd-4c2f-a871-d5beda02c2fa",
-      "note": "author",
-      "added": "2026-12-04",
-      "by": "POLO389"
-    }
-  ]
+    "about":  "MineFrames access list: licensed Minecraft Java accounts allowed to use the mod. Only collaborators of this repository can change it (tools/access.ps1 in MineFrames).",
+    "players":  [
+                    {
+                        "name":  "Memepixx_",
+                        "uuid":  "973bdd4c-b6bd-4c2f-a871-d5beda02c2fa",
+                        "note":  "author",
+                        "added":  "2026-12-04",
+                        "by":  "POLO389"
+                    },
+                    {
+                        "name":  "Notch",
+                        "uuid":  "069a79f4-44e9-4726-a5be-fca90e38aaf5",
+                        "note":  "test",
+                        "added":  "2026-12-04",
+                        "by":  "POLO389"
+                    }
+                ]
 }
