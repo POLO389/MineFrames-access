@@ -2,6 +2,13 @@
     "about":  "MineFrames access list: licensed Minecraft Java accounts allowed to use the mod. Only collaborators of this repository can change it (tools/access.ps1 in MineFrames).",
     "players":  [
                     {
+                        "name":  "CLEXXD",
+                        "uuid":  "b9d10982-f0a6-4ddd-8894-11e0b4ede773",
+                        "note":  "",
+                        "added":  "2026-12-04",
+                        "by":  "POLO389"
+                    },
+                    {
                         "name":  "Memepixx_",
                         "uuid":  "973bdd4c-b6bd-4c2f-a871-d5beda02c2fa",
                         "note":  "author",
